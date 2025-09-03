@@ -1,0 +1,73 @@
+body {
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caixa-ola {
+    color: black; font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    background-color: white;;
+    width: 480px;
+    height: 386px;
+    left: 249px;
+    top: 198px;
+    border-radius: 25px 25px 25px 25px;
+    flex-direction: column;
+}
+
+.tm-acesso {
+    font-size: 50px;
+}
+
+.user, .pass {
+    margin-bottom: 15px;
+    width: 363px;
+    height: 85px;
+    left: 307px;
+    top: 348px;
+    border-radius: 50px 50px 50px 50px;
+    background: #B1B2B5FF;
+    justify-self: center;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    padding-left: 25px;
+}
+
+.pass input, .user input {
+    width: 60vh;
+    border: none;
+    outline: none;
+    background: transparent;
+    justify-self: center;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    font-size: larger;
+}
+
+.bt-enviar {
+    align-items: center;
+    width: 150px;
+    height: 51px;
+    left: 414px;
+    top: 509px;
+    border-radius: 50px 50px 50px 50px;
+    background-color: #B1B2B5FF;
+    display: flex;
+    font-size: 40%;
+}
+
+.bt-enviar button {
+    font-size: 25px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    width: 100vh;
+}
